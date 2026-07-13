@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+
+# Model weights / training artifacts (large, regenerate via `python -m magface.train`)
+checkpoints/
+*.pt
+*.pth
+
+# Datasets (large / third-party, not redistributed)
+Celebrity Faces Dataset/
+Celebrity Faces Dataset Aligned/
+archive.zip
+
+# Editor / tooling
+.vscode/
+.idea/
